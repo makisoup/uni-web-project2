@@ -1,0 +1,293 @@
+/** background-image: linear-gradient(#FC5E55, #FA4083); **/
+
+html {
+  background-color: #6b0e03;
+  background-size: cover;
+  padding-bottom: 0%;
+}
+
+body {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("images/redflowers.jpg");
+  background-position: top center;
+  background-repeat: repeat;
+  font-family: "Spectral", serif;
+  font-size: 1.125rem;
+}
+
+.container {
+  width: 1024px;
+  min-height: 300px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 20px;
+
+}
+
+main {
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  text-align: center;
+}
+
+.card1 {
+  background-image: linear-gradient(
+      rgba(255, 255, 255, 0.555),
+      rgba(255, 255, 255, 0.315)
+    ),
+    url("images/grasscherries.jpg");
+  background-size: cover;
+  background-position: bottom;
+  min-height: 250px;
+  width: 30%;
+  border-radius: 5px 6px 5px 6px;
+  box-shadow: 5px 5px 10px rgba(13, 13, 64, 0.71);
+}
+
+.card1:hover {
+  background-image: url(images/27659.jpg);
+}
+
+.card2 {
+  background-image: linear-gradient(
+      rgba(255, 255, 255, 0.555),
+      rgba(255, 255, 255, 0.315)
+    ),
+    url(images/jaspanshrine.jpg);
+  background-size: cover;
+  background-position: bottom;
+  width: 30%;
+  min-height: 250px;
+  border-radius: 5px 6px 5px 6px;
+  box-shadow: 5px 5px 10px rgba(13, 13, 64, 0.71);
+}
+.card2:hover {
+  background-image: url(images/parade.jpg);
+}
+.card4 {
+  background-image: linear-gradient(
+      rgba(255, 255, 255, 0.555),
+      rgba(255, 255, 255, 0.315)
+    ),
+    url(images/drawing.jpg);
+  background-size: cover;
+  background-position: bottom;
+  width: 30%;
+  min-height: 250px;
+  border-radius: 5px 6px 5px 6px;
+  box-shadow: 5px 5px 10px rgba(13, 13, 64, 0.71);
+}
+.card4:hover {
+  background-image: url(images/woodartpiece.jpg);
+}
+
+.card5 {
+  background-image: url(images/card2_terralight.jpg);
+  background-size: cover;
+  background-position: bottom;
+  width: 30%;
+  min-height: 250px;
+  border-radius: 5px 6px 5px 6px;
+  box-shadow: 5px 5px 10px rgba(13, 13, 64, 0.71);
+}
+.card5:hover {
+  background-image: url(images/card2_terramadre.jpg);
+}
+
+.card6 {
+  background-image: url(images/card2_terralight.jpg);
+  background-size: cover;
+  background-position: bottom;
+  width: 30%;
+  min-height: 250px;
+  border-radius: 5px 6px 5px 6px;
+  box-shadow: 5px 5px 10px rgba(13, 13, 64, 0.71);
+}
+.card6:hover {
+  background-image: url(images/card2_terramadre.jpg);
+}
+
+.card7 {
+  background-image: url(images/card2_terralight.jpg);
+  background-size: cover;
+  background-position: bottom;
+  width: 30%;
+  min-height: 250px;
+  border-radius: 5px 6px 5px 6px;
+  box-shadow: 5px 5px 10px rgba(13, 13, 64, 0.71);
+}
+.card7:hover {
+  background-image: url(images/card2_terramadre.jpg);
+}
+
+/** we did this to uniformally expand each card **/
+.card1,
+.card2,
+.card3,
+.card4,
+.card5,
+.card6,
+.card7 {
+  padding: 30px 30px 20px 30px;
+  margin-bottom: 15px;
+  box-sizing: border-box;
+}
+p {
+  line-height: 1.75rem;
+  font-family: "M PLUS 1 Code", sans-serif;
+  margin-bottom: 0.5rem;
+  color: white;
+}
+p1 {
+  line-height: 1rem;
+  margin-bottom: 0.4rem;
+  color: white;
+}
+.herobox1 {
+  flex: 2;
+  padding-right: 100px;
+}
+
+.herobox2 {
+  flex: 1;
+}
+
+/** the image had to be styled - border radius **/
+.herobox2 img {
+  border-radius: 5px 6px 5px 6px;
+  box-shadow: 5px 5px 10px rgba(13, 13, 64, 0.71);
+}
+h1 {
+  font-size: 3rem;
+  font-family: "Spectral", serif;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: white;
+}
+
+h2 {
+  font-size: 2rem;
+  font-family: "Playfair Display", serif;
+  margin-top: 20px;
+}
+
+h4 {
+  font-size: 3rem;
+  font-family: "Spectral", serif;
+  margin-top: 1px;
+  color: white;
+}
+
+.cards p {
+  font-size: 0.85rem;
+  line-height: 1.2rem;
+  margin: 10px 30px 20px 30px;
+}
+
+.cards i {
+  font-size: 100px;
+  padding-top: 30px;
+}
+.cards a {
+  color: black;
+  text-decoration: none;
+}
+
+/** ----NAV BAR AREA AND BUTTONS **/
+
+.button1 {
+  display: inline-block;
+  background-color: #000000;
+  color: rgba(255, 0, 0, 0.541);
+  font-family: "Playfair Display", serif;
+  padding: 11px 25px;
+  text-decoration: none;
+  border-radius: 5px 6px 5px 6px;
+  box-shadow: 5px 5px 10px rgba(13, 13, 64, 0.71);
+}
+
+.button1:hover {
+  background-color: aquamarine;
+  transition-duration: 0.5s;
+}
+
+/** this handles the a tag and it is a an if for some reason it just works this way**/
+a.button1 {
+  display: inline-block;
+  margin-top: 1;
+}
+.button1 {
+  margin-left: 10px;
+}
+
+.navbutton {
+  border: 3px solid #000000;
+  background-color: black;
+  padding: 10px 20px;
+  font-family: "Playfair Display", serif;
+  display: inline-block;
+  position: relative;
+  color: white
+}
+
+.dropdown {
+  display: none;
+  position: absolute;
+  z-index: 1;
+  padding-top: 20px;
+  text-align: center;
+}
+.navbutton:hover .dropdown {
+  display: block;
+}
+
+.dropdown .navbutton {
+  width: 120px;
+  background-color: rgb(0, 0, 0);
+}
+
+.dropdown .navbutton a {
+  color: rgba(255, 4, 4, 0.541);
+  background-color: black;
+}
+
+/** ----DESCRIPTION AREA **/
+
+.descriptions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.dbox {
+  width: 40%;
+  padding: 50px;
+  border: 1px solid white;
+  box-sizing: border-box;
+  margin-top: 50px;
+}
+
+.dbox p:last-of-type {
+  font-size: 0.8rem;
+  padding-left: 30px;
+}
+footer{
+  padding-bottom: 0px;
+}
